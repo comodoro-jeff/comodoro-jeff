@@ -82,8 +82,6 @@ O projeto contempla o desenvolvimento de um fluxo experimental de análise e mod
 
 Também utiliza **SHAP (SHapley Additive exPlanations)** para investigar a importância das variáveis e interpretar as previsões dos modelos.
 
-O notebook pode ser executado diretamente no Google Colab, sem necessidade de download manual do conjunto de dados.
-
 **Principais conceitos:** Análise Exploratória de Dados, Dados Desbalanceados, Classificação, Regressão Logística, Random Forest, XGBoost, Otimização de Hiperparâmetros, Métricas de Classificação e SHAP.
 
 ---
