@@ -61,7 +61,7 @@ Este perfil reúne projetos acadêmicos e pessoais que representam minha trajet�
 
 # 📂 Projetos em Destaque
 
-### [Porsche Sales Dashboard](https://github.com/comodoro-jeff/porsche-sales-dashboard) 
+### [Credit Card Fraud Detection](https://github.com/comodoro-jeff/credit-card-fraud-detection) 
 
 **Data Analytics • Business Intelligence • Data Visualization • IA Generativa**
 
