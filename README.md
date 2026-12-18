@@ -65,6 +65,22 @@ Este perfil reúne projetos acadêmicos e pessoais que representam minha trajet�
 
 **Data Analytics • Business Intelligence • Data Visualization • IA Generativa**
 
+Prova de conceito de **Ciência de Dados e Machine Learning** voltada à detecção de fraudes em transações com cartão de crédito, com foco no desafio de classificação em conjuntos de dados altamente desbalanceados.
+
+O projeto contempla o desenvolvimento de um fluxo experimental de análise e modelagem preditiva, incluindo preparação dos dados, comparação entre Regressão Logística, Random Forest e XGBoost, otimização de hiperparâmetros e ajuste do limiar de decisão.
+
+Também utiliza **SHAP (SHapley Additive exPlanations)** para investigar a importância das variáveis e interpretar as previsões dos modelos.
+
+O notebook pode ser executado diretamente no Google Colab, sem necessidade de download manual do conjunto de dados.
+
+**Principais conceitos:** Análise Exploratória de Dados, Dados Desbalanceados, Classificação, Regressão Logística, Random Forest, XGBoost, Otimização de Hiperparâmetros, Métricas de Classificação e SHAP.
+
+---
+
+### [Porsche Sales Dashboard](https://github.com/comodoro-jeff/porsche-sales-dashboard) 
+
+**Data Analytics • Business Intelligence • Data Visualization • IA Generativa**
+
 Projeto de análise de dados desenvolvido a partir de uma base de vendas da Porsche, com o objetivo de transformar dados comerciais em informações estratégicas por meio de uma **dashboard interativa publicada na web.**
 
 A solução reúne indicadores executivos, filtros dinâmicos e visualizações voltadas à análise do desempenho comercial, permitindo explorar a distribuição das vendas por estado, a evolução das vendas dos modelos ao longo do tempo e a procura por veículos usados em comparação aos zero milhas.
