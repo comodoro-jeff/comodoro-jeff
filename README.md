@@ -72,6 +72,20 @@ Este perfil reúne projetos acadêmicos e pessoais que representam minha trajet�
 
 # 📂 Projetos em Destaque
 
+### [Data Pilot — Dashboard de Vendas com IA](https://github.com/comodoro-jeff/data-pilot)
+
+**Data Analytics • Business Intelligence • Data Visualization • IA Generativa**
+
+Projeto de análise de dados desenvolvido como parte de um desafio prático, com o objetivo de transformar uma base de vendas em uma solução interativa de **Business Intelligence integrada à Inteligência Artificial Generativa**.
+
+A solução utiliza **Python, Streamlit e Plotly** para apresentar indicadores de desempenho comercial, filtros dinâmicos e visualizações da evolução mensal da receita. Também incorpora um agente conversacional integrado à API do **OpenRouter**, permitindo realizar consultas sobre os dados em linguagem natural.
+
+O agente utiliza **Function Calling** para acionar funções implementadas em Python, responsáveis pelos cálculos dos indicadores. Dessa forma, as respostas quantitativas são fundamentadas nos resultados obtidos diretamente da base de dados.
+
+**Principais conceitos:** Preparação de Dados, Análise de Dados, Indicadores de Desempenho, Business Intelligence, Visualização de Dados, Streamlit, IA Generativa, Engenharia de Prompt e Function Calling.
+
+---
+
 ### [Credit Card Fraud Detection](https://github.com/comodoro-jeff/credit-card-fraud-detection) 
 
 **Data Analytics • Business Intelligence • Data Visualization • IA Generativa**
