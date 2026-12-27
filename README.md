@@ -40,9 +40,11 @@ Este perfil reúne projetos acadêmicos e pessoais que representam minha trajet�
 ![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge&logo=python&logoColor=white)
 ![SHAP](https://img.shields.io/badge/SHAP-6A5ACD?style=for-the-badge&logo=python&logoColor=white)
+![SHAP](https://img.shields.io/badge/SHAP-6A5ACD?style=for-the-badge)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![YOLO](https://img.shields.io/badge/YOLO-111F68?style=for-the-badge&logo=ultralytics&logoColor=white)
 ![PennyLane](https://img.shields.io/badge/PennyLane-6C4CF1?style=for-the-badge&logoColor=white)
+![PennyLane](https://img.shields.io/badge/PennyLane-6C4CF1?style=for-the-badge)
 
 ### Desenvolvimento de Aplicações & Visualização de Dados
 
@@ -66,6 +68,7 @@ Este perfil reúne projetos acadêmicos e pessoais que representam minha trajet�
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Jupyter Notebook](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=525252)
+![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=525252)
 ![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
 
 ### IA Generativa & Integração com APIs
@@ -77,6 +80,7 @@ Este perfil reúne projetos acadêmicos e pessoais que representam minha trajet�
 
 ### Gerenciamento de Ambiente e Dependências
 
+![Python-dotenv](https://img.shields.io/badge/Python--dotenv-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Python-dotenv](https://img.shields.io/badge/Python--dotenv-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 ---
