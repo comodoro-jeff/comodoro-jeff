@@ -128,6 +128,7 @@ O projeto utiliza o **NotebookLM** como ferramenta de apoio à investigação, c
 
 ---
 
+<!--
 ### [Tupã — Environmental Data](https://github.com/comodoro-jeff/tupa-environmental-data)
 
 **IoT • Data Science • Séries Temporais • Modelagem Preditiva**
@@ -139,7 +140,9 @@ O projeto combina aquisição de dados por sensores, comunicação utilizando **
 **Principais conceitos:** IoT, Coleta de Dados, MQTT, Análise de Dados, Séries Temporais e Modelagem Preditiva.
 
 ---
+-->
 
+<!--
 ### [Vigilante YOLO](https://github.com/comodoro-jeff/vigilante-yolo)
 
 **Computer Vision • Machine Learning • YOLO • Dataset**
@@ -151,7 +154,9 @@ O projeto contempla o fluxo completo de experimentação, desde a **criação e 
 **Principais conceitos:** Dataset, Machine Learning, Deep Learning, Visão Computacional, YOLO e Inferência.
 
 ---
+-->
 
+<!--
 ### [Independence Day Game](https://github.com/comodoro-jeff/Independece-Day-Game)
 
 **Unity • C# • Computação Gráfica • Física Computacional**
@@ -161,6 +166,7 @@ Prova de conceito acadêmica desenvolvida na **Unity** para aplicação prática
 O projeto consiste em um jogo 3D no qual o jogador controla uma nave espacial, desviando de asteroides e enfrentando inimigos.
 
 ---
+-->
 
 # 📚 Atualmente Estudando
 
