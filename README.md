@@ -97,6 +97,18 @@ O agente utiliza **Function Calling** para acionar funções implementadas em Py
 
 ---
 
+### [Agente de IA do Trello](https://github.com/comodoro-jeff/agente-ia-trello)
+
+**Python • Inteligência Artificial • Agentes de IA • Google ADK • Gemini • Integração com APIs**
+
+Projeto de desenvolvimento de um **agente inteligente para gerenciamento de tarefas**, capaz de interpretar solicitações em linguagem natural e executar operações diretamente em um quadro Trello.
+
+A solução utiliza **Python, Google ADK e Google Gemini** para interpretar as intenções do usuário e acionar ferramentas desenvolvidas para criação, consulta, atualização de status e remoção de tarefas. Também incorpora validações para evitar duplicidades, normalização de entradas e tratamento de exceções.
+
+**Principais conceitos:** Agentes de IA, Large Language Models (LLMs), Engenharia de Prompt, Google ADK, Google Gemini, Integração com APIs, Automação de Processos e Python.
+
+---
+
 ### [Credit Card Fraud Detection](https://github.com/comodoro-jeff/credit-card-fraud-detection) 
 
 **Data Analytics • Business Intelligence • Data Visualization • IA Generativa**
