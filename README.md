@@ -44,6 +44,11 @@ Este perfil reúne projetos acadêmicos e pessoais que representam minha trajet�
 ![YOLO](https://img.shields.io/badge/YOLO-111F68?style=for-the-badge&logo=ultralytics&logoColor=white)
 ![PennyLane](https://img.shields.io/badge/PennyLane-6C4CF1?style=for-the-badge&logoColor=white)
 
+### Desenvolvimento de Aplicações & Visualização de Dados
+
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
+
 ### Desenvolvimento Web
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -63,16 +68,22 @@ Este perfil reúne projetos acadêmicos e pessoais que representam minha trajet�
 ![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=525252)
 ![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
 
-### IA Generativa & Produtividade
+### IA Generativa & Integração com APIs
 
-![Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![OpenRouter](https://img.shields.io/badge/OpenRouter-6467F2?style=for-the-badge&logo=openrouter&logoColor=white)
+![OpenAI SDK](https://img.shields.io/badge/OpenAI%20SDK-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![NotebookLM](https://img.shields.io/badge/NotebookLM-4285F4?style=for-the-badge&logo=google&logoColor=white)
+
+### Gerenciamento de Ambiente e Dependências
+
+![Python-dotenv](https://img.shields.io/badge/Python--dotenv-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 ---
 
 # 📂 Projetos em Destaque
 
-### [Data Pilot — Dashboard de Vendas com IA](https://github.com/comodoro-jeff/data-pilot)
+### [Data Pilot](https://github.com/comodoro-jeff/data-pilot)
 
 **Data Analytics • Business Intelligence • Data Visualization • IA Generativa**
 
