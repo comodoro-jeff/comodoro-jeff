@@ -74,6 +74,8 @@ Este perfil reúne projetos acadêmicos e pessoais que representam minha trajet�
 ![OpenAI SDK](https://img.shields.io/badge/OpenAI%20SDK-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![NotebookLM](https://img.shields.io/badge/NotebookLM-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Google ADK](https://img.shields.io/badge/Google%20ADK-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Trello API](https://img.shields.io/badge/Trello%20API-0052CC?style=for-the-badge&logo=trello&logoColor=white)
 
 ### Gerenciamento de Ambiente e Dependências
 
@@ -137,6 +139,7 @@ O projeto utiliza HTML em arquivo único e contou com o apoio de **IA generativa
 
 ---
 
+<!--
 ### [Data Career Second Brain](https://github.com/comodoro-jeff/data-career-second-brain) 
 
 **Data Research • Machine Learning • Inteligência Artificial • NotebookLM**
@@ -150,6 +153,7 @@ O projeto utiliza o **NotebookLM** como ferramenta de apoio à investigação, c
 **Principais conceitos:** Pesquisa documental, análise de fontes, organização do conhecimento, Data Science, Machine Learning, Inteligência Artificial e mercado de tecnologia.
 
 ---
+-->
 
 <!--
 ### [Tupã — Environmental Data](https://github.com/comodoro-jeff/tupa-environmental-data)
